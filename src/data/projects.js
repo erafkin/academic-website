@@ -1,12 +1,25 @@
 export const projects = [
   {
+    title: "Plato's Cave",
+    location: "AE Studio",
+    location_background: "#eb4e27",
+    blurb: "We create a shared representation space learned from multiple dense models and train activation probes in the shared space. We are then able to effectively transfer the probe to an unseen model. Won first place at the AE Studio in-person track for the RSI Hackathon.",
+    links: [
+      { label: "GitHub", href: "https://github.com/agencyenterprise/platos-cave" },
+      { label: "LessWrong", href: "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub"}
+    ],
+    tags: ["alignment", "nlp", "shared representation space", "mech. interp"]
+  },
+  {
     title: "Swarmish",
     location: "AE Studio",
     location_background: "#eb4e27",
-    blurb: "We introduce a modular 3-round setup in which an agent swarm creates a language called Swarmish; a new agent swarm must complete a collaborative task while communicating only in Swarmish; and a final agent swarm attempts to decode Swarmish using only the transcripts of the task and an optional task description. We find no model was able to produce a language that was both sufficiently productive to play the game but also was completely uninterpretable. We also found that the ability to decode Swarmish depends strongly on how much context the decoder has about the swarm's task. Won first place at the AE Studio LA hub for a Swarm Aligment Hackathon.",
+    blurb: "We introduce a modular 3-round setup in which an agent swarm creates a language called Swarmish; a new agent swarm must complete a collaborative task while communicating only in Swarmish; and a final agent swarm attempts to decode Swarmish using only the transcripts of the task and an optional task description. We find no model was able to produce a language that was both sufficiently productive to play the game but also was completely uninterpretable. We also found that the ability to decode Swarmish depends strongly on how much context the decoder has about the swarm's task. Won first place at the AE Studio LA hub for the Swarm Aligment Hackathon.",
     links: [
       { label: "GitHub", href: "https://github.com/tommyet/swarmish" },
-      { label: "LessWrong", href: "https://www.lesswrong.com/posts/7eJF9p8rnaAAcKbZa/swarmish-what-happens-when-agent-swarms-create-language"}
+      { label: "LessWrong", href: "https://www.lesswrong.com/posts/7eJF9p8rnaAAcKbZa/swarmish-what-happens-when-agent-swarms-create-language"},
+      { label: "LessWrong follow up", href: "https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario"}
+
     ],
     tags: ["alignment", "nlp", "swarm alignment", "synthetic language production"]
   },
