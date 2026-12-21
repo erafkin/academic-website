@@ -8,7 +8,7 @@ export const projects = [
       { label: "GitHub", href: "https://github.com/agencyenterprise/platos-cave" },
       { label: "LessWrong", href: "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub"}
     ],
-    tags: ["alignment", "shared representation space", "mech. interp"]
+    tags: ["alignment", "shared representation space", "mech. interp."]
   },
   {
     title: "Swarmish",
